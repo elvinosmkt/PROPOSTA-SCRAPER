@@ -1,0 +1,8 @@
+{
+  "name": "proposta scraper ",
+  "description": "Plataforma de Scouting 2.0 que utiliza Inteligência Artificial Generativa para automatizar a busca de talentos no Instagram.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
